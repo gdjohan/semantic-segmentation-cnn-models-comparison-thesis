@@ -1,0 +1,2 @@
+seed,model,encoder,loss,optimizer,num_epochs,best_epoch,best_miou,best_road_iou,best_accuracy,final_loss
+42,unetplusplus,resnet50,DiceBCE,adamw,150,117,0.864987850189209,0.7602355480194092,0.9723892211914062,0.09303918376564979
